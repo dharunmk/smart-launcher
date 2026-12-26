@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Deep obsidian circle -->
+    <path
+        android:fillColor="#0F1322"
+        android:pathData="M54,0c29.82,0 54,24.18 54,54s-24.18,54 -54,54 -54,-24.18 -54,-54 24.18,-54 54,-54z" />
+
+    <!-- Soft ambient circle glow -->
+    <path
+        android:fillColor="#1A2342"
+        android:pathData="M54,12c23.2,0 42,18.8 42,42s-18.8,42 -42,42 -42,-18.8 -42,-42 18.8,-42 42,-42z" />
+
+    <!-- Subtle orbital rim -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,15c21.54,0 39,17.46 39,39s-17.46,39 -39,39 -39,-17.46 -39,-39 17.46,-39 39,-39z"
+        android:strokeWidth="1.6"
+        android:strokeColor="#3A6C8CFF" />
+
+    <!-- Bold modern "S" shadow -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M71,36C69,30 62.5,27 54.5,27C44.8,27 38,32.2 38,39.5C38,46.8 44.5,50 54.5,53.2C64.8,56.5 71,60 71,68C71,76.5 63.2,82 53,82C44,82 37.5,78 35,72"
+        android:strokeWidth="12.5"
+        android:strokeColor="#44000000"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Bold modern "S" base ribbon -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M70,34C68,28 61.5,25 53.5,25C43.8,25 37,30.2 37,37.5C37,44.8 43.5,48 53.5,51.2C63.8,54.5 70,58 70,66C70,74.5 62.2,80 52,80C43,80 36.5,76 34,70"
+        android:strokeWidth="12"
+        android:strokeColor="#6C8CFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Upper accent highlight -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M70,34C68,28 61.5,25 53.5,25C43.8,25 37,30.2 37,37.5C37,43.2 41.2,46.5 48.2,49.3"
+        android:strokeWidth="12"
+        android:strokeColor="#38BDF8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Lower accent tail -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M61,54.3C66.8,57.2 70,60.6 70,66C70,74.5 62.2,80 52,80C43,80 36.5,76 34,70"
+        android:strokeWidth="12"
+        android:strokeColor="#8E6CFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Crisp bright core highlight -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M68,33C65.5,28 60,26 53.5,26C44.5,26 38.5,30.8 38.5,37.5C38.5,44.2 44.5,47.2 53.5,50.2C62.8,53.2 68.5,56.8 68.5,65.5C68.5,73.2 61.5,78.5 52,78.5C44,78.5 38,75.2 35.8,70.2"
+        android:strokeWidth="3.2"
+        android:strokeColor="#66FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>
