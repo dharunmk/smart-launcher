@@ -1,4 +1,4 @@
-package com.orbit.launcher.ui
+package com.smart.launcher.ui
 
 import android.animation.Animator
 import android.animation.AnimatorListenerAdapter
@@ -23,13 +23,13 @@ import android.speech.RecognizerIntent
 import android.text.TextUtils
 import android.view.*
 import android.widget.*
-import com.orbit.launcher.R
-import com.orbit.launcher.data.AppRepository
-import com.orbit.launcher.data.IconPackManager
-import com.orbit.launcher.data.NotificationBadgeManager
-import com.orbit.launcher.data.SettingsRepository
-import com.orbit.launcher.model.*
-import com.orbit.launcher.service.OrbitAccessibilityService
+import com.smart.launcher.R
+import com.smart.launcher.data.AppRepository
+import com.smart.launcher.data.IconPackManager
+import com.smart.launcher.data.NotificationBadgeManager
+import com.smart.launcher.data.SettingsRepository
+import com.smart.launcher.model.*
+import com.smart.launcher.service.SmartAccessibilityService
 
 class LauncherActivity : Activity() {
 
@@ -1608,11 +1608,11 @@ class LauncherActivity : Activity() {
             GestureAction.NONE -> {}
             GestureAction.OPEN_DRAWER -> openDrawer()
             GestureAction.SEARCH -> openUniversalSearch()
-            GestureAction.EXPAND_NOTIFICATIONS -> if (!OrbitAccessibilityService.expandNotifications()) expandStatusBarFallback("expandNotificationsPanel")
-            GestureAction.EXPAND_QUICK_SETTINGS -> if (!OrbitAccessibilityService.expandQuickSettings()) expandStatusBarFallback("expandSettingsPanel")
+            GestureAction.EXPAND_NOTIFICATIONS -> if (!SmartAccessibilityService.expandNotifications()) expandStatusBarFallback("expandNotificationsPanel")
+            GestureAction.EXPAND_QUICK_SETTINGS -> if (!SmartAccessibilityService.expandQuickSettings()) expandStatusBarFallback("expandSettingsPanel")
             GestureAction.OPEN_SETTINGS -> startActivity(Intent(this, SettingsActivity::class.java))
-            GestureAction.LOCK_SCREEN -> if (!OrbitAccessibilityService.lockScreen()) Toast.makeText(this, "Enable Smart Gestures Helper in Accessibility Settings", Toast.LENGTH_LONG).show()
-            GestureAction.OPEN_RECENTS -> if (!OrbitAccessibilityService.openRecents()) Toast.makeText(this, "Enable Smart Gestures Helper in Accessibility Settings", Toast.LENGTH_LONG).show()
+            GestureAction.LOCK_SCREEN -> if (!SmartAccessibilityService.lockScreen()) Toast.makeText(this, "Enable Smart Gestures Helper in Accessibility Settings", Toast.LENGTH_LONG).show()
+            GestureAction.OPEN_RECENTS -> if (!SmartAccessibilityService.openRecents()) Toast.makeText(this, "Enable Smart Gestures Helper in Accessibility Settings", Toast.LENGTH_LONG).show()
             GestureAction.OVERVIEW -> openOverview()
             GestureAction.TOGGLE_DOCK -> {
                 settings = settings.copy(dockEnabled = !settings.dockEnabled)

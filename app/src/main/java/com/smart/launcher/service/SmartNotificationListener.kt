@@ -1,13 +1,13 @@
-package com.orbit.launcher.service
+package com.smart.launcher.service
 
 import android.app.Notification
 import android.os.Handler
 import android.os.Looper
 import android.service.notification.NotificationListenerService
 import android.service.notification.StatusBarNotification
-import com.orbit.launcher.data.NotificationBadgeManager
+import com.smart.launcher.data.NotificationBadgeManager
 
-class OrbitNotificationListener : NotificationListenerService() {
+class SmartNotificationListener : NotificationListenerService() {
 
     private val mainHandler = Handler(Looper.getMainLooper())
 

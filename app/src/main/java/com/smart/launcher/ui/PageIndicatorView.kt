@@ -1,11 +1,11 @@
-package com.orbit.launcher.ui
+package com.smart.launcher.ui
 
 import android.content.Context
 import android.graphics.Canvas
 import android.graphics.Paint
 import android.graphics.RectF
 import android.view.View
-import com.orbit.launcher.model.PageIndicatorStyle
+import com.smart.launcher.model.PageIndicatorStyle
 
 class PageIndicatorView(context: Context) : View(context) {
 

@@ -1,4 +1,4 @@
-package com.orbit.launcher.model
+package com.smart.launcher.model
 
 import java.util.UUID
 

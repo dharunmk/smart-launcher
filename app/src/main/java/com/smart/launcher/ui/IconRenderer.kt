@@ -1,11 +1,11 @@
-package com.orbit.launcher.ui
+package com.smart.launcher.ui
 
 import android.content.Context
 import android.graphics.*
 import android.graphics.drawable.AdaptiveIconDrawable
 import android.util.LruCache
-import com.orbit.launcher.data.AppRepository
-import com.orbit.launcher.model.*
+import com.smart.launcher.data.AppRepository
+import com.smart.launcher.model.*
 import java.text.SimpleDateFormat
 import java.util.Calendar
 import java.util.Date

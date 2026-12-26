@@ -1,12 +1,12 @@
-package com.orbit.launcher.data
+package com.smart.launcher.data
 
 import android.content.ComponentName
 import android.content.Context
 import android.provider.Settings
-import com.orbit.launcher.service.OrbitNotificationListener
+import com.smart.launcher.service.SmartNotificationListener
 
 /**
- * In-memory hub for real-time notification counts per package, populated by [OrbitNotificationListener].
+ * In-memory hub for real-time notification counts per package, populated by [SmartNotificationListener].
  */
 object NotificationBadgeManager {
 
@@ -46,7 +46,7 @@ object NotificationBadgeManager {
             context.contentResolver,
             "enabled_notification_listeners"
         ) ?: return false
-        val expected = ComponentName(context, OrbitNotificationListener::class.java).flattenToString()
+        val expected = ComponentName(context, SmartNotificationListener::class.java).flattenToString()
         return enabled.contains(expected)
     }
 }

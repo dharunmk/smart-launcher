@@ -1,4 +1,4 @@
-package com.orbit.launcher.ui
+package com.smart.launcher.ui
 
 import android.content.Context
 import android.content.res.ColorStateList
@@ -17,7 +17,7 @@ import android.view.View
 import android.view.ViewGroup
 import android.widget.ImageView
 import android.widget.TextView
-import com.orbit.launcher.model.LabelWeight
+import com.smart.launcher.model.LabelWeight
 import java.io.File
 import kotlin.math.roundToInt
 
@@ -261,7 +261,7 @@ object GoogleSansFont {
 fun resolveLabelTypeface(weight: LabelWeight): Typeface = GoogleSansFont.byWeight(weight)
 
 /**
- * Lightweight safe arithmetic evaluator for Orbit Search quick calculations
+ * Lightweight safe arithmetic evaluator for Smart Search quick calculations
  * (supports +, -, *, /, ^, %, parentheses, decimals).
  */
 object QuickMath {

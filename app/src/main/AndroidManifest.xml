@@ -47,11 +47,11 @@
         android:dataExtractionRules="@xml/data_extraction_rules"
         android:fullBackupContent="@xml/backup_rules"
         android:hardwareAccelerated="true"
-        android:icon="@drawable/ic_launcher_orbit"
+        android:icon="@drawable/ic_launcher_smart"
         android:label="@string/app_name"
-        android:roundIcon="@drawable/ic_launcher_orbit_round"
+        android:roundIcon="@drawable/ic_launcher_smart_round"
         android:supportsRtl="true"
-        android:theme="@style/Theme.OrbitLauncher">
+        android:theme="@style/Theme.SmartLauncher">
 
         <activity
             android:name=".ui.LauncherActivity"
@@ -77,11 +77,11 @@
             android:exported="true"
             android:label="@string/settings_title"
             android:parentActivityName=".ui.LauncherActivity"
-            android:theme="@style/Theme.OrbitSettings"
+            android:theme="@style/Theme.SmartSettings"
             android:windowSoftInputMode="adjustResize" />
 
         <service
-            android:name=".service.OrbitNotificationListener"
+            android:name=".service.SmartNotificationListener"
             android:exported="true"
             android:label="@string/notification_listener_label"
             android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
@@ -91,7 +91,7 @@
         </service>
 
         <service
-            android:name=".service.OrbitAccessibilityService"
+            android:name=".service.SmartAccessibilityService"
             android:exported="true"
             android:label="@string/accessibility_service_label"
             android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">

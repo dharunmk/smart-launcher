@@ -1,4 +1,4 @@
-package com.orbit.launcher.ui
+package com.smart.launcher.ui
 
 import android.appwidget.AppWidgetHostView
 import android.content.Context
@@ -13,10 +13,10 @@ import android.widget.FrameLayout
 import android.widget.LinearLayout
 import android.widget.OverScroller
 import android.widget.TextView
-import com.orbit.launcher.data.AppRepository
-import com.orbit.launcher.data.NotificationBadgeManager
-import com.orbit.launcher.data.SettingsRepository
-import com.orbit.launcher.model.*
+import com.smart.launcher.data.AppRepository
+import com.smart.launcher.data.NotificationBadgeManager
+import com.smart.launcher.data.SettingsRepository
+import com.smart.launcher.model.*
 import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale

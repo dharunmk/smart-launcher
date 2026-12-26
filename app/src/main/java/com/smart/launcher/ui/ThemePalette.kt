@@ -1,9 +1,9 @@
-package com.orbit.launcher.ui
+package com.smart.launcher.ui
 
 import android.content.Context
 import android.content.res.Configuration
 import android.graphics.Color
-import com.orbit.launcher.model.ThemeMode
+import com.smart.launcher.model.ThemeMode
 
 data class ThemePalette(
     val isDark: Boolean,

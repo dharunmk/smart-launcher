@@ -1,4 +1,4 @@
-package com.orbit.launcher.data
+package com.smart.launcher.data
 
 import android.app.ActivityOptions
 import android.content.ComponentName
@@ -16,8 +16,8 @@ import android.os.Process
 import android.os.UserHandle
 import android.provider.Settings
 import android.view.View
-import com.orbit.launcher.model.AppInfo
-import com.orbit.launcher.model.DrawerSort
+import com.smart.launcher.model.AppInfo
+import com.smart.launcher.model.DrawerSort
 
 class AppRepository(
     private val context: Context,

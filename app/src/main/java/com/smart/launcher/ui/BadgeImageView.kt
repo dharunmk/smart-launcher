@@ -1,4 +1,4 @@
-package com.orbit.launcher.ui
+package com.smart.launcher.ui
 
 import android.content.Context
 import android.graphics.Bitmap
@@ -6,9 +6,9 @@ import android.graphics.Canvas
 import android.graphics.Paint
 import android.graphics.RectF
 import android.view.View
-import com.orbit.launcher.model.BadgePosition
-import com.orbit.launcher.model.BadgeSize
-import com.orbit.launcher.model.BadgeStyle
+import com.smart.launcher.model.BadgePosition
+import com.smart.launcher.model.BadgeSize
+import com.smart.launcher.model.BadgeStyle
 
 /**
  * Lightweight hardware-friendly view rendering a shaped app/folder icon bitmap

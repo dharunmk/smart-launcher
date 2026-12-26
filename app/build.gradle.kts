@@ -4,16 +4,16 @@ plugins {
 }
 
 android {
-    namespace = "com.orbit.launcher"
+    namespace = "com.smart.launcher"
     compileSdk = 34
     buildToolsVersion = "34.0.0"
 
     defaultConfig {
-        applicationId = "com.orbit.launcher"
+        applicationId = "com.smart.launcher"
         minSdk = 26
         targetSdk = 34
-        versionCode = 4
-        versionName = "4.0.0"
+        versionCode = 5
+        versionName = "4.1.0"
     }
 
     buildTypes {

@@ -1,1 +1,1 @@
--keep class com.orbit.launcher.** { *; }
+-keep class com.smart.launcher.** { *; }

@@ -1,4 +1,4 @@
-package com.orbit.launcher.ui
+package com.smart.launcher.ui
 
 import android.Manifest
 import android.app.Activity
@@ -24,10 +24,10 @@ import android.text.TextWatcher
 import android.view.*
 import android.view.inputmethod.EditorInfo
 import android.widget.*
-import com.orbit.launcher.R
-import com.orbit.launcher.data.AppRepository
-import com.orbit.launcher.data.NotificationBadgeManager
-import com.orbit.launcher.model.*
+import com.smart.launcher.R
+import com.smart.launcher.data.AppRepository
+import com.smart.launcher.data.NotificationBadgeManager
+import com.smart.launcher.model.*
 
 /**
  * Upgraded v2.0 cohesive glassmorphic dialogs, action sheets, folder popups, and universal search.

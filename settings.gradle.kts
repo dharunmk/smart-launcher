@@ -14,5 +14,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "OrbitLauncher"
+rootProject.name = "SmartLauncher"
 include(":app")

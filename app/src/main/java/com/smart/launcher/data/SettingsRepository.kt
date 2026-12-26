@@ -1,8 +1,8 @@
-package com.orbit.launcher.data
+package com.smart.launcher.data
 
 import android.content.Context
 import android.content.SharedPreferences
-import com.orbit.launcher.model.*
+import com.smart.launcher.model.*
 import org.json.JSONArray
 import org.json.JSONObject
 
@@ -221,7 +221,7 @@ class SettingsRepository(context: Context) {
 
     fun exportBackupJson(): String {
         val root = JSONObject()
-        root.put("format", "orbit-launcher-backup")
+        root.put("format", "smart-launcher-backup")
         root.put("version", 2)
         root.put("exportedAt", System.currentTimeMillis())
         root.put("settings", serializeSettings(loadSettings()))
@@ -244,7 +244,8 @@ class SettingsRepository(context: Context) {
     fun importBackupJson(jsonString: String): Boolean {
         return try {
             val root = JSONObject(jsonString)
-            if (root.optString("format") != "orbit-launcher-backup") return false
+            val fmt = root.optString("format")
+            if (fmt != "smart-launcher-backup" && fmt != "orbit-launcher-backup") return false
             val editor = prefs.edit()
             root.optJSONObject("settings")?.let {
                 editor.putString(KEY_SETTINGS, serializeSettings(parseSettings(it)).toString())
@@ -655,7 +656,7 @@ class SettingsRepository(context: Context) {
     }
 
     companion object {
-        private const val PREFS_NAME = "orbit_launcher_prefs"
+        private const val PREFS_NAME = "smart_launcher_prefs"
         private const val KEY_SETTINGS = "settings_json"
         private const val KEY_HOME_ITEMS = "home_items_json"
         private const val KEY_DOCK_ITEMS = "dock_items_json"

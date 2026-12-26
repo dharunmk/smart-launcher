@@ -1,4 +1,4 @@
-package com.orbit.launcher.service
+package com.smart.launcher.service
 
 import android.accessibilityservice.AccessibilityService
 import android.content.Context
@@ -10,7 +10,7 @@ import android.view.accessibility.AccessibilityEvent
  * Optional accessibility helper enabling Nova-style global gestures:
  * Lock Screen, Expand Notifications, Quick Settings, and Recents.
  */
-class OrbitAccessibilityService : AccessibilityService() {
+class SmartAccessibilityService : AccessibilityService() {
 
     override fun onServiceConnected() {
         super.onServiceConnected()
@@ -32,7 +32,7 @@ class OrbitAccessibilityService : AccessibilityService() {
 
     companion object {
         @Volatile
-        private var instance: OrbitAccessibilityService? = null
+        private var instance: SmartAccessibilityService? = null
 
         fun isEnabled(context: Context): Boolean {
             if (instance != null) return true

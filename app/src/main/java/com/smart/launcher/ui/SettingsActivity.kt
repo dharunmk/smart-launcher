@@ -1,4 +1,4 @@
-package com.orbit.launcher.ui
+package com.smart.launcher.ui
 
 import android.app.Activity
 import android.app.AlertDialog
@@ -19,13 +19,13 @@ import android.view.View
 import android.view.ViewGroup
 import android.view.WindowInsets
 import android.widget.*
-import com.orbit.launcher.R
-import com.orbit.launcher.data.AppRepository
-import com.orbit.launcher.data.IconPackManager
-import com.orbit.launcher.data.NotificationBadgeManager
-import com.orbit.launcher.data.SettingsRepository
-import com.orbit.launcher.model.*
-import com.orbit.launcher.service.OrbitAccessibilityService
+import com.smart.launcher.R
+import com.smart.launcher.data.AppRepository
+import com.smart.launcher.data.IconPackManager
+import com.smart.launcher.data.NotificationBadgeManager
+import com.smart.launcher.data.SettingsRepository
+import com.smart.launcher.model.*
+import com.smart.launcher.service.SmartAccessibilityService
 
 /**
  * Redesigned Nova 8-inspired Settings screen featuring:
@@ -442,7 +442,7 @@ class SettingsActivity : Activity() {
             if (matches("Gesture Two Finger Swipe Down")) addEnum(card, "Two-Finger Swipe Down", settings.gestureTwoFingerDown, GestureAction.values(), { it.displayName }) { p -> updateSettings { it.copy(gestureTwoFingerDown = p) } }
             if (matches("Gesture Home Button")) addEnum(card, "Home Button (on Home)", settings.gestureHomeButton, GestureAction.values(), { it.displayName }) { p -> updateSettings { it.copy(gestureHomeButton = p) } }
             if (matches("Accessibility Helper lock screen recents")) {
-                val accOk = OrbitAccessibilityService.isEnabled(this)
+                val accOk = SmartAccessibilityService.isEnabled(this)
                 addRow(card, "Accessibility Helper", if (accOk) "Enabled • Lock Screen & Recents ready" else "Tap to enable Lock Screen & Recents") {
                     try { startActivity(Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS)) } catch (_: Throwable) {}
                 }

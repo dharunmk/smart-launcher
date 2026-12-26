@@ -1,4 +1,4 @@
-package com.orbit.launcher.ui
+package com.smart.launcher.ui
 
 import android.content.Context
 import android.graphics.Color
@@ -11,10 +11,10 @@ import android.view.*
 import android.view.inputmethod.EditorInfo
 import android.view.inputmethod.InputMethodManager
 import android.widget.*
-import com.orbit.launcher.R
-import com.orbit.launcher.data.AppRepository
-import com.orbit.launcher.data.NotificationBadgeManager
-import com.orbit.launcher.model.*
+import com.smart.launcher.R
+import com.smart.launcher.data.AppRepository
+import com.smart.launcher.data.NotificationBadgeManager
+import com.smart.launcher.model.*
 import kotlin.math.abs
 import kotlin.math.ceil
 import kotlin.math.roundToInt

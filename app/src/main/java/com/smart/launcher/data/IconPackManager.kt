@@ -1,4 +1,4 @@
-package com.orbit.launcher.data
+package com.smart.launcher.data
 
 import android.content.Context
 import android.content.Intent
@@ -8,7 +8,7 @@ import android.content.res.XmlResourceParser
 import android.graphics.*
 import android.graphics.drawable.BitmapDrawable
 import android.graphics.drawable.Drawable
-import com.orbit.launcher.model.IconPackInfo
+import com.smart.launcher.model.IconPackInfo
 import org.xmlpull.v1.XmlPullParser
 import org.xmlpull.v1.XmlPullParserFactory
 
